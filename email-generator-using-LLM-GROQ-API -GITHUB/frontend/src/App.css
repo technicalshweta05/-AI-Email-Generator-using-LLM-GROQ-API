@@ -1,0 +1,292 @@
+
+/* Main Container */
+
+.app-container {
+  min-height: 100vh;
+  padding: 45px 6%;
+  background: #f3f8f4;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo-icon {
+  font-size: 30px;
+  color: #198754;
+  margin-bottom: 8px;
+}
+
+.app-header h1 {
+  font-size: 34px;
+  color: #173c2a;
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+
+.app-header p {
+  color: #718477;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Main Container */
+
+.generator-container {
+  max-width: 1250px;
+  min-height: 480px;
+  margin: auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(28, 75, 48, 0.07);
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+/* Prompt Section */
+
+.prompt-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.prompt-section label,
+.email-heading label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #234b34;
+  margin-bottom: 12px;
+}
+
+.prompt-section textarea {
+  width: 100%;
+  min-height: 210px;
+  padding: 16px;
+  resize: vertical;
+  border: 1px solid #c9ddce;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  font-family: inherit;
+  line-height: 1.6;
+  color: #294936;
+  background: #ffffff;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.prompt-section textarea:focus {
+  border-color: #198754;
+  box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.12);
+}
+
+.prompt-section textarea::placeholder {
+  color: #9aafa0;
+}
+
+/* Generate Button */
+
+.generate-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  background: #198754;
+  border: none;
+  border-radius: 7px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  background: #146c43;
+}
+
+.generate-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Clear Button */
+
+.clear-btn {
+  align-self: flex-start;
+  margin-top: 12px;
+  padding: 8px 18px;
+  border: 1px solid #c9ddce;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #38634a;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  background: #eaf5ed;
+  border-color: #198754;
+  color: #146c43;
+}
+
+/* Email Section */
+
+.email-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.email-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.email-output {
+  flex: 1;
+  min-height: 350px;
+  border: 1px solid #d8e6dc;
+  border-radius: 8px;
+  padding: 20px;
+  background: #f9fcf9;
+  box-sizing: border-box;
+}
+
+.email-output pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #294936;
+  margin: 0;
+}
+
+/* Copy Button */
+
+.copy-btn {
+  border: 1px solid #198754;
+  background: #ffffff;
+  color: #198754;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.copy-btn:hover {
+  background: #198754;
+  color: #ffffff;
+}
+
+/* Empty State */
+
+.empty-state {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 42px;
+  color: #a9cdb4;
+  margin-bottom: 10px;
+}
+
+.empty-state h3 {
+  font-size: 17px;
+  color: #355641;
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  max-width: 280px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #8a9e90;
+}
+
+/* Loading */
+
+.loading-message {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #198754;
+  gap: 15px;
+}
+
+.loader {
+  width: 35px;
+  height: 35px;
+  border: 4px solid #dceee1;
+  border-top-color: #198754;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Footer */
+
+.app-footer {
+  text-align: center;
+  margin-top: 35px;
+  color: #829688;
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 30px 15px;
+  }
+
+  .app-header h1 {
+    font-size: 26px;
+  }
+
+  .generator-container {
+    grid-template-columns: 1fr;
+    padding: 22px;
+    gap: 30px;
+  }
+
+  .email-output {
+    min-height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header h1 {
+    font-size: 23px;
+  }
+
+  .generator-container {
+    padding: 16px;
+  }
+
+  .prompt-section textarea {
+    min-height: 180px;
+  }
+}
